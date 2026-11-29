@@ -7,7 +7,7 @@ export type Screenshot = {
 };
 
 export const engagements = {
-  manilov: { ru: 'Разработка для ИП Манилов Тимур Викторович', en: 'Developed for Timur Viktorovich Manilov, Sole Proprietor' },
+  manilov: { ru: 'Разработка в команде ИП Манилов Тимур Викторович', en: 'Developed as part of the team at Timur Viktorovich Manilov, Sole Proprietor' },
   pushmobile: { ru: 'Разработка для ООО «Pushmobile»', en: 'Developed for Pushmobile LLC' },
   freelance: { ru: 'Частный фриланс', en: 'Independent freelance project' },
 } as const;
@@ -39,14 +39,14 @@ export const projects: Project[] = [
     engagement: 'manilov',
     subtitle: 'Магазин в телефоне. Управление — в браузере.',
     description: 'Цветочный магазин в телефоне: букеты, категории и корзина. За приложением — API и инструменты управления магазином.',
-    contribution: 'Восстановил приложение, заброшенное на несколько лет, и запустил его на iOS и Android. Затем развивал функциональность и занимался публикацией в App Store и Google Play.',
+    contribution: 'Разрабатывал клиентскую часть приложения на Flutter для iOS и Android, внедрял новые функции и сопровождал публикации в App Store и Google Play.',
     stack: ['Flutter', 'Dart', 'iOS', 'Android'],
     color: 'rose', mark: 'a.', nodes: ['Приложение', 'API магазина', 'Админка'],
     context: 'Помочь покупателю выбрать букет в приложении, а сотрудникам — работать с каталогом и заказами через административную панель. Мобильную и внутреннюю части связывает серверный API.',
     screenshots: [{ src: 'projects/amelia/01-catalog.webp', width: 562, height: 1280, alt: { ru: 'Amelia: каталог букетов с ценами и категориями', en: 'Amelia: bouquet catalogue with prices and categories' }, caption: { ru: 'Мобильное приложение — каталог букетов', en: 'Mobile app — bouquet catalogue' } }],
     system: [
-      { title: 'Восстановление проекта', text: 'Разобрал зависимости после незавершённого рефакторинга, заменил несовместимые библиотеки и исправил типизацию.' },
-      { title: 'iOS и Android', text: 'Восстановил сборку и запуск Flutter-приложения на обеих платформах.' },
+      { title: 'Клиентская часть', text: 'Разрабатывал интерфейс и пользовательские сценарии мобильного приложения на Flutter.' },
+      { title: 'iOS и Android', text: 'Обновлял зависимости и обеспечивал работу приложения на обеих платформах.' },
       { title: 'Развитие и публикации', text: 'Добавлял новые функции и сопровождал публикации приложения в App Store и Google Play.' },
     ],
   },
@@ -55,7 +55,7 @@ export const projects: Project[] = [
     engagement: 'manilov',
     subtitle: 'Сайт, приложение и управление в одной системе.',
     description: 'Цифровой сервис прихода: информация о храме, молитвослов, подача записок и пожертвования. Сайт и мобильный интерфейс связаны с общей системой.',
-    contribution: 'Самостоятельно разработал сайт, административную панель, серверную часть и мобильное приложение. Опубликовал приложение в App Store и Google Play, подключил онлайн-оплату и подписки на пожертвования.',
+    contribution: 'Разрабатывал серверную и клиентскую части проекта: сайт, административную панель и мобильное приложение. Опубликовал приложение в App Store и Google Play, подключил онлайн-оплату и подписки на пожертвования.',
     stack: ['Nuxt', 'Vue', 'Flutter', 'Capacitor', 'Node.js', 'TypeScript', 'MySQL'],
     color: 'sand', mark: 'В', nodes: ['Сайт и клиент', 'Серверный API', 'Управление'],
     context: 'Сделать информацию и сервисы прихода доступными с компьютера и телефона. Посетитель может познакомиться с храмом и перейти к нужному действию; сервер и административная панель связывают интерфейсы с внутренней работой продукта.',
@@ -64,7 +64,7 @@ export const projects: Project[] = [
       { src: 'projects/vratarnitsa/02-mobile.webp', width: 358, height: 775, alt: { ru: 'Вратарница: мобильная версия сайта с навигацией', en: 'Vratarnitsa: mobile layout and navigation' }, caption: { ru: 'Мобильная версия — те же сервисы на узком экране', en: 'Mobile layout — the same services on a smaller screen' } },
     ],
     system: [
-      { title: 'Полный цикл разработки', text: 'Без участия других разработчиков создал сайт, административную панель, серверный API и мобильное приложение.' },
+      { title: 'Полный цикл разработки', text: 'Разрабатывал серверный API, сайт, административную панель и мобильное приложение.' },
       { title: 'Мобильный релиз', text: 'Довёл приложение до публикации в App Store и Google Play. В проекте использовались Flutter и Capacitor на разных этапах развития.' },
       { title: 'Платежи и подписки', text: 'Интегрировал онлайн-оплату и систему подписок на пожертвования.' },
     ],
@@ -246,23 +246,23 @@ export const projectEnglish: Record<string, ProjectText> = {
   amelia: {
     name: 'Amelia', kind: 'Mobile flower shop',
     description: 'A flower shop on your phone: bouquets, categories, and a basket, backed by an API and store management tools.',
-    contribution: 'Revived an app that had been abandoned for several years and got it running on iOS and Android. Continued adding features and handling releases on the App Store and Google Play.',
+    contribution: 'Developed the Flutter frontend for iOS and Android, added new features, and handled releases on the App Store and Google Play.',
     context: 'Help customers choose a bouquet in the app while staff manage products and orders in a separate dashboard. The backend connects the mobile storefront with the store’s internal tools.',
     nodes: ['Shopping app', 'Store API', 'Dashboard'],
     system: [
-      { title: 'Project recovery', text: 'Reviewed dependencies left by an unfinished refactor, replaced incompatible libraries, and fixed typing issues.' },
-      { title: 'iOS and Android', text: 'Restored the Flutter app’s builds and launch on both platforms.' },
+      { title: 'Frontend development', text: 'Developed the Flutter mobile interface and user workflows.' },
+      { title: 'iOS and Android', text: 'Updated dependencies and maintained compatibility with both platforms.' },
       { title: 'Development and releases', text: 'Added features and handled releases on the App Store and Google Play.' },
     ],
   },
   vratarnitsa: {
     name: 'Vratarnitsa', kind: 'Parish website & mobile services',
     description: 'Parish information, a prayer book, prayer requests, and donations, brought together in web and mobile interfaces.',
-    contribution: 'Independently built the website, administration dashboard, backend, and mobile app. Published the app on the App Store and Google Play, and integrated online payments and recurring donations.',
+    contribution: 'Developed the backend and frontend, including the website, administration dashboard, and mobile app. Published the app on the App Store and Google Play, and integrated online payments and recurring donations.',
     context: 'Make parish information and services accessible on desktop and mobile. Visitors can learn about the church and access the services they need, while the backend and administration dashboard support the product’s day-to-day operation.',
     nodes: ['Web & mobile', 'Backend API', 'Management'],
     system: [
-      { title: 'End-to-end development', text: 'Built the website, administration dashboard, backend API, and mobile app without other developers.' },
+      { title: 'End-to-end development', text: 'Developed the backend API, website, administration dashboard, and mobile app.' },
       { title: 'Mobile release', text: 'Took the app through publication on the App Store and Google Play. Flutter and Capacitor were used at different stages of the project.' },
       { title: 'Payments and subscriptions', text: 'Integrated online payments and recurring donation subscriptions.' },
     ],
